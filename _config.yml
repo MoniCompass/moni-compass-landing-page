@@ -1,0 +1,60 @@
+# Site
+title: MoniCompass
+description: Track your income, expenses and accounts on iPhone, iPad and Mac. Private by design, with on-device AI that never sends your financial data anywhere.
+url: https://monicompass.com
+
+# Page title
+page_title                                : MoniCompass
+
+# App Info
+ios_app_id                                :                                           # Set once the app is live on the App Store (e.g. 718043190).
+appstore_link                             :                                           # Set once the app is live. While blank, the hero shows "Coming soon".
+
+app_icon                                  : assets/images/icon.png
+app_name                                  : MoniCompass
+app_description                           : Know where your money goes.
+app_slogan                                : Private, on-device finance tracking for iPhone, iPad and Mac.
+
+enable_smart_app_banner                   : false                                     # Requires ios_app_id.
+
+
+# Information About Yourself
+your_name                                 : MoniCompass
+your_link                                 :
+email_address                             :                                           # Shown as a mail icon in the footer when set.
+
+
+# Theme Settings
+link_color                                : "#1d63ea"
+
+
+plugins:
+  - jekyll-seo-tag        # Adds all the important SEO meta tags by default.
+  - jekyll-sitemap        # Adds sitemap to the website at /sitemap.xml
+
+
+####################################################
+### Jekyll Configuration. No need to touch this. ###
+####################################################
+
+# Set the Sass partials directory, as we're using @imports
+sass:
+  style: compressed
+  sass_dir: /assets/css/_sass
+
+# Exclude these files from your production _site
+exclude:
+  - LICENSE
+  - README.md
+  - CNAME
+  - Gemfile
+  - Gemfile.lock
+
+# Docs: https://jekyllrb.com/docs/collections/
+collections:
+  pages:
+    output: true
+    permalink: /:path/
+
+# Markdown rendering
+markdown: kramdown

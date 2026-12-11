@@ -1,0 +1,30 @@
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title class="pageTitle">{{ site.page_title }}</title>
+	<meta name="description" content="{{ site.app_description }}">
+	<link rel="icon" type="image/png" href="{{ site.app_icon | relative_url }}">
+	<link rel="apple-touch-icon" sizes="180x180" href="{{ '/assets/images/apple-touch-icon.png' | relative_url }}">
+
+	<!-- Prevent dark mode flash by applying saved theme before CSS loads -->
+	<script>
+		(function () {
+			var theme = localStorage.getItem('theme');
+			if (theme) {
+				document.documentElement.setAttribute('data-theme', theme);
+			} else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+				document.documentElement.setAttribute('data-theme', 'dark');
+			}
+		})();
+	</script>
+
+	<!-- Smart App Banner -->
+	{% if site.enable_smart_app_banner and site.ios_app_id %}
+	<meta name="apple-itunes-app" content="app-id={{ site.ios_app_id }}">
+	{% endif %}
+
+	<!-- SEO meta tags -->
+	{% seo %}
+
+	<link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}" />
+</head>
